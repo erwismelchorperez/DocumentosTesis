@@ -1,0 +1,557 @@
+\begin{thebibliography}{70}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Adiputra et~al.(2025)Adiputra, Lin, and
+  Wanchai]{adiputra2025effectiveness}
+I~Nyoman~Mahayasa Adiputra, Pei-Chun Lin, and Paweena Wanchai.
+\newblock The effectiveness of generative adversarial network-based
+  oversampling methods for imbalanced multi-class credit score classification.
+\newblock \emph{Electronics}, 14\penalty0 (4):\penalty0 697, 2025.
+\newblock \doi{10.3390/electronics14040697}.
+
+\bibitem[Ali~Shahee and Patel(2025)]{ali2025explainable}
+Shaukat Ali~Shahee and Rujavi Patel.
+\newblock An explainable adasyn-based focal loss approach for credit
+  assessment.
+\newblock \emph{Journal of Forecasting}, 2025.
+\newblock \doi{10.1002/for.3252}.
+
+\bibitem[Alonso-Robisco and Carb{\'o}(2025)]{alonso2025should}
+Andres Alonso-Robisco and Jos{\'e}~Manuel Carb{\'o}.
+\newblock Should we trust the credit decisions provided by machine learning
+  models?
+\newblock \emph{Computational Economics}, pages 1--30, 2025.
+\newblock \doi{10.1007/s10614-025-10855-x}.
+
+\bibitem[Aruleba and Sun(2024)]{aruleba2024effective}
+Idowu Aruleba and Yanxia Sun.
+\newblock Effective credit risk prediction using ensemble classifiers with
+  model explanation.
+\newblock \emph{IEEE Access}, 2024.
+\newblock \doi{10.1109/ACCESS.2024.3445308}.
+
+\bibitem[Aruleba and Sun(2025{\natexlab{a}})]{aruleba2025effective}
+Idowu Aruleba and Yanxia Sun.
+\newblock An improved ensemble method with data resampling for credit risk
+  prediction.
+\newblock \emph{IEEE Access}, 2025{\natexlab{a}}.
+\newblock \doi{10.1109/ACCESS.2025.3563432}.
+
+\bibitem[Aruleba and Sun(2025{\natexlab{b}})]{aruleba2025enhanced}
+Idowu Aruleba and Yanxia Sun.
+\newblock Enhanced credit risk prediction using deep learning and smote-enn
+  resampling.
+\newblock \emph{Machine Learning with Applications}, 21:\penalty0 100692,
+  2025{\natexlab{b}}.
+\newblock \doi{10.1016/j.mlwa.2025.100692}.
+
+\bibitem[Aruleba and Sun(2025{\natexlab{c}})]{aruleba2025improved}
+Idowu Aruleba and Yanxia Sun.
+\newblock An improved ensemble method with data resampling for credit risk
+  prediction.
+\newblock \emph{IEEE Access}, 2025{\natexlab{c}}.
+\newblock \doi{10.1109/ACCESS.2025.3563432}.
+
+\bibitem[Bai and Wen(2025)]{bai2025improved}
+Lu~Bai and Xuezhou Wen.
+\newblock Improved artificial bee colony algorithm for feature selection to
+  enhance the prediction of credit risk in smes.
+\newblock \emph{Computational Economics}, pages 1--34, 2025.
+\newblock \doi{10.1007/s10614-025-10955-8}.
+
+\bibitem[Baisholan et~al.(2025)Baisholan, Dietz, Gnatyuk, Turdalyuly, Matson,
+  and Baisholanova]{baisholan2025fraudx}
+Nazerke Baisholan, J~Eric Dietz, Sergiy Gnatyuk, Mussa Turdalyuly, Eric~T
+  Matson, and Karlygash Baisholanova.
+\newblock Fraudx ai: An interpretable machine learning framework for credit
+  card fraud detection on imbalanced datasets.
+\newblock \emph{Computers}, 14\penalty0 (4):\penalty0 120, 2025.
+\newblock \doi{10.3390/computers14040120}.
+
+\bibitem[Batista et~al.(2003)Batista, Bazzan, Monard,
+  et~al.]{batista2003balancing}
+Gustavo~EAPA Batista, Ana~LC Bazzan, Maria~Carolina Monard, et~al.
+\newblock Balancing training data for automated annotation of keywords: a case
+  study.
+\newblock \emph{Wob}, 3:\penalty0 10--18, 2003.
+
+\bibitem[Batista et~al.(2004)Batista, Prati, and Monard]{batista2004study}
+Gustavo~EAPA Batista, Ronaldo~C Prati, and Maria~Carolina Monard.
+\newblock A study of the behavior of several methods for balancing machine
+  learning training data.
+\newblock \emph{ACM SIGKDD explorations newsletter}, 6\penalty0 (1):\penalty0
+  20--29, 2004.
+\newblock \doi{10.1145/1007730.100773}.
+
+\bibitem[Canete-Sifuentes et~al.(2022)Canete-Sifuentes, Monroy, and
+  Medina-Perez]{canete2022ft4cip}
+Leonardo Canete-Sifuentes, Raul Monroy, and Miguel~Angel Medina-Perez.
+\newblock Ft4cip: A new functional tree for classification in class imbalance
+  problems.
+\newblock \emph{Knowledge-Based Systems}, 252:\penalty0 109294, 2022.
+\newblock \doi{10.1016/j.knosys.2022.109294}.
+
+\bibitem[Chang et~al.(2024)Chang, Xu, Akinloye, Benson, and
+  Hall]{chang2024prediction}
+Victor Chang, Qianwen~Ariel Xu, Shola~Habib Akinloye, Vladlena Benson, and Karl
+  Hall.
+\newblock Prediction of bank credit worthiness through credit risk analysis: an
+  explainable machine learning study.
+\newblock \emph{Annals of Operations Research}, pages 1--25, 2024.
+\newblock \doi{10.1007/s10479-024-06134-x}.
+
+\bibitem[Chawla et~al.(2002)Chawla, Bowyer, Hall, and
+  Kegelmeyer]{chawla2002smote}
+Nitesh~V Chawla, Kevin~W Bowyer, Lawrence~O Hall, and W~Philip Kegelmeyer.
+\newblock Smote: synthetic minority over-sampling technique.
+\newblock \emph{Journal of artificial intelligence research}, 16:\penalty0
+  321--357, 2002.
+\newblock \doi{10.1613/jair.953}.
+
+\bibitem[Damanik and Liu(2025)]{damanik2025advanced}
+Nurafni Damanik and Chuan-Ming Liu.
+\newblock Advanced fraud detection: Leveraging k-smoteenn and stacking ensemble
+  to tackle data imbalance and extract insights.
+\newblock \emph{IEEE Access}, 2025.
+\newblock \doi{10.1109/ACCESS.2024}.
+
+\bibitem[Darwish et~al.(2025)Darwish, Salama, and
+  Elzoghabi]{darwish2025intelligent}
+Saad~M Darwish, Amr~Ibrahim Salama, and Adel~A Elzoghabi.
+\newblock Intelligent approach to detecting online fraudulent trading with
+  solution for imbalanced data in fintech forensics.
+\newblock \emph{Scientific Reports}, 15\penalty0 (1):\penalty0 1--19, 2025.
+\newblock \doi{10.1038/s41598-025-01223-8}.
+
+\bibitem[Dinh et~al.(2019)Dinh, Fujinami, and Huynh]{dinh2019estimating}
+Duy-Tai Dinh, Tsutomu Fujinami, and Van-Nam Huynh.
+\newblock Estimating the optimal number of clusters in categorical data
+  clustering by silhouette coefficient.
+\newblock In \emph{International Symposium on Knowledge and Systems Sciences},
+  pages 1--17. Springer, 2019.
+\newblock \doi{10.1007/978-981-15-1209-4_1}.
+
+\bibitem[Do et~al.(2024)Do, Babaei, and Pagnottoni]{do2024explainable}
+Thanh~Thuy Do, Golnoosh Babaei, and Paolo Pagnottoni.
+\newblock Explainable machine learning for credit risk management when features
+  are dependent.
+\newblock \emph{Measurement: Interdisciplinary Research and Perspectives},
+  22\penalty0 (4):\penalty0 315--340, 2024.
+\newblock \doi{10.1080/15366367.2023.2261186}.
+
+\bibitem[Do{\u{g}}an et~al.(2025)Do{\u{g}}an, Chelery~Komath, and
+  Sayilir]{dougan2025credit}
+Murat Do{\u{g}}an, Muhammed~Aslam Chelery~Komath, and {\"O}zlem Sayilir.
+\newblock Credit rating prediction with esg data using data mining methods.
+\newblock \emph{Future Business Journal}, 11\penalty0 (1):\penalty0 79, 2025.
+\newblock \doi{10.1186/s43093-025-00490-1}.
+
+\bibitem[Garc{\'\i}a-Borroto et~al.(2010)Garc{\'\i}a-Borroto,
+  Mart{\'\i}nez-Trinidad, Carrasco-Ochoa, Medina-P{\'e}rez, and
+  Ruiz-Shulcloper]{garcia2010lcmine}
+Milton Garc{\'\i}a-Borroto, Jos{\'e}~Fco Mart{\'\i}nez-Trinidad,
+  Jes{\'u}s~Ariel Carrasco-Ochoa, Miguel~Angel Medina-P{\'e}rez, and Jos{\'e}
+  Ruiz-Shulcloper.
+\newblock Lcmine: An efficient algorithm for mining discriminative regularities
+  and its application in supervised classification.
+\newblock \emph{Pattern Recognition}, 43\penalty0 (9):\penalty0 3025--3034,
+  2010.
+\newblock \doi{10.1016/j.patcog.2010.04.008}.
+
+\bibitem[Garc{\'\i}a-C{\'e}spedes et~al.(2025)Garc{\'\i}a-C{\'e}spedes,
+  Alias-Carrascosa, and Moreno]{garcia2025machine}
+Rub{\'e}n Garc{\'\i}a-C{\'e}spedes, Francisco~J Alias-Carrascosa, and Manuel
+  Moreno.
+\newblock On machine learning models explainability in the banking sector: the
+  case of shap.
+\newblock \emph{Journal of the Operational Research Society}, pages 1--13,
+  2025.
+\newblock \doi{10.1080/01605682.2025.2485263}.
+
+\bibitem[Gasmi et~al.(2025)Gasmi, Neji, Smiti, and Soui]{gasmi2025features}
+Ines Gasmi, Sana Neji, Salima Smiti, and Makram Soui.
+\newblock Features selection for credit risk prediction problem.
+\newblock \emph{Information Systems Frontiers}, pages 1--20, 2025.
+\newblock \doi{10.1007/s10796-024-10559-x}.
+
+\bibitem[Gramifar et~al.(2026)Gramifar, Kabir, and Khan]{gramifar2026credit}
+Mohammad Gramifar, Golam Kabir, and Sharfuddin~Ahmed Khan.
+\newblock Credit risk assessment using bayesian networks and machine learning
+  approaches.
+\newblock \emph{Advanced Engineering Informatics}, 74:\penalty0 104638, 2026.
+\newblock \doi{10.1016/j.aei.2026.104638}.
+
+\bibitem[Han and Jung(2024)]{han2024nate}
+Seongil Han and Haemin Jung.
+\newblock Nate: Non-parametric approach for explainable credit scoring on
+  imbalanced class.
+\newblock \emph{PloS one}, 19\penalty0 (12):\penalty0 e0316454, 2024.
+\newblock \doi{10.1371/journal.pone.0316454}.
+
+\bibitem[Hartomo et~al.(2025)Hartomo, Arthur, and Nataliani]{hartomo2025novel}
+Kristoko~Dwi Hartomo, Christian Arthur, and Yessica Nataliani.
+\newblock A novel weighted loss tabtransformer integrating explainable ai for
+  imbalanced credit risk datasets.
+\newblock \emph{IEEE Access}, 2025.
+\newblock \doi{10.1109/ACCESS.2025.3541878}.
+
+\bibitem[Hu et~al.(2025)Hu, Tsai, and Wang]{hu2025combining}
+Ya-Han Hu, Chih-Fong Tsai, and Pei-Ting Wang.
+\newblock Combining multiple data resampling methods and classifier ensembles
+  for better financial distress prediction: homogeneous and heterogeneous
+  approaches.
+\newblock \emph{Annals of Operations Research}, pages 1--22, 2025.
+\newblock \doi{10.1007/s10479-025-06706-5}.
+
+\bibitem[Huang(1997)]{huang1997clustering}
+Z~Huang.
+\newblock Clustering large data sets with mixed numeric and categorical
+  values," proceedings of 1st pacific-asia conference on knowledge discouvery
+  and data mining.
+\newblock 1997.
+
+\bibitem[Huang(1998)]{huang1998extensions}
+Zhexue Huang.
+\newblock Extensions to the k-means algorithm for clustering large data sets
+  with categorical values.
+\newblock \emph{Data mining and knowledge discovery}, 2\penalty0 (3):\penalty0
+  283--304, 1998.
+\newblock \doi{10.1023/A:1009769707641}.
+
+\bibitem[Kandi and Dopico(2025)]{kandi2025evaluating}
+Kianeh Kandi and Antonio~Garcia Dopico.
+\newblock Evaluating the performance of deep convolutional neural networks and
+  support vector regression for creditworthiness prediction in the financial
+  sector.
+\newblock \emph{Inteligencia Artificial}, 28\penalty0 (76):\penalty0 66--84,
+  2025.
+\newblock \doi{10.4114/intartif.vol28iss76pp66-84}.
+
+\bibitem[Kandi and Garc{\'\i}a-Dopico(2025)]{kandi2025enhancing}
+Kianeh Kandi and Antonio Garc{\'\i}a-Dopico.
+\newblock Enhancing performance of credit card model by utilizing lstm networks
+  and xgboost algorithms.
+\newblock \emph{Machine Learning and Knowledge Extraction}, 7\penalty0
+  (1):\penalty0 20, 2025.
+\newblock \doi{10.3390/make7010020}.
+
+\bibitem[Keskin and {\"O}zk{\i}r(2026)]{keskin2026gradient}
+Zehra Keskin and Vildan {\"O}zk{\i}r.
+\newblock Gradient boosting framework with weight of evidence encoding for
+  vehicle credit default prediction under extreme class imbalance.
+\newblock \emph{Mathematics}, 14\penalty0 (11):\penalty0 1935, 2026.
+
+\bibitem[Kuswardana et~al.(2025)Kuswardana, Prasetya, Trimono, and
+  Diyasa]{kuswardana2025comparison}
+Dendy~Arizki Kuswardana, Dwi~Arman Prasetya, Trimono Trimono, and I~Gede
+  Susrama~Mas Diyasa.
+\newblock Comparison of elbow and silhouette methods in optimizing k-prototype
+  clustering for customer transactions.
+\newblock \emph{Jurnal Ilmiah Edutic: Pendidikan dan Informatika}, 12\penalty0
+  (1):\penalty0 43--48, 2025.
+\newblock \doi{10.21107/edutic.v12i1.29744}.
+
+\bibitem[Li and Yan(2025)]{li2025prediction}
+Ying Li and Keyue Yan.
+\newblock Prediction of bank credit customers churn based on machine learning
+  and interpretability analysis.
+\newblock \emph{Data Science in Finance and Economics}, 5\penalty0
+  (1):\penalty0 19, 2025.
+\newblock \doi{10.3934/DSFE.2025002}.
+
+\bibitem[Liang et~al.(2025)Liang, Hou, Liang, Li, and
+  Yao]{liang2025application}
+Ruilin Liang, Yuke Hou, Xin Liang, Bo~Li, and XiaoXuan Yao.
+\newblock The application of data mining models in personal credit risk
+  control.
+\newblock \emph{International Journal of Image and Graphics}, page 2750034,
+  2025.
+\newblock \doi{10.1142/S0219467827500343}.
+
+\bibitem[Lin et~al.(2025)Lin, Song, Cao, Gu, and Li]{lin2025credit}
+Shuoyan Lin, Dandan Song, Boyi Cao, Xin Gu, and Jiazhan Li.
+\newblock Credit risk assessment of automobile loans using machine
+  learning-based shapley additive explanations approach.
+\newblock \emph{Engineering Applications of Artificial Intelligence},
+  147:\penalty0 110236, 2025.
+\newblock \doi{10.1016/j.engappai.2025.110236}.
+
+\bibitem[Lin and Liu(2025)]{lin2025deep}
+Wangke Lin and Yue Liu.
+\newblock Deep learning-based attention mechanism algorithm for blockchain
+  credit default prediction.
+\newblock \emph{International Journal of Advanced Computer Science \&
+  Applications}, 16\penalty0 (2), 2025.
+
+\bibitem[Loyola-Gonz{\'a}lez et~al.(2017)Loyola-Gonz{\'a}lez, Medina-P{\'e}rez,
+  Mart{\'\i}nez-Trinidad, Carrasco-Ochoa, Monroy, and
+  Garc{\'\i}a-Borroto]{loyola2017pbc4cip}
+Octavio Loyola-Gonz{\'a}lez, Miguel~Angel Medina-P{\'e}rez, Jos{\'e}~Fco
+  Mart{\'\i}nez-Trinidad, Jes{\'u}s~Ariel Carrasco-Ochoa, Ra{\'u}l Monroy, and
+  Milton Garc{\'\i}a-Borroto.
+\newblock Pbc4cip: A new contrast pattern-based classifier for class imbalance
+  problems.
+\newblock \emph{Knowledge-Based Systems}, 115:\penalty0 100--109, 2017.
+\newblock \doi{10.1016/j.knosys.2016.10.018}.
+
+\bibitem[Lu et~al.(2025{\natexlab{a}})Lu, Su, Zhang, Chai, and Yu]{lu2025llm}
+Sichong Lu, Yi~Su, Xiaoming Zhang, Jiahui Chai, and Lean Yu.
+\newblock Llm-infused bi-level semantic enhancement for corporate credit risk
+  prediction.
+\newblock \emph{Information Processing \& Management}, 62\penalty0
+  (4):\penalty0 104091, 2025{\natexlab{a}}.
+\newblock \doi{10.1016/j.ipm.2025.104091}.
+
+\bibitem[Lu et~al.(2025{\natexlab{b}})Lu, Zhang, Su, Liu, and
+  Yu]{lu2025efficient}
+Sichong Lu, Xiaoming Zhang, Yi~Su, Xiaojun Liu, and Lean Yu.
+\newblock Efficient multimodal learning for corporate credit risk prediction
+  with an extended deep belief network.
+\newblock \emph{Annals of Operations Research}, pages 1--38,
+  2025{\natexlab{b}}.
+\newblock \doi{10.1007/s10479-025-06612-w}.
+
+\bibitem[Lundberg and Lee(2017)]{lundberg2017unified}
+Scott~M Lundberg and Su-In Lee.
+\newblock A unified approach to interpreting model predictions.
+\newblock \emph{Advances in neural information processing systems}, 30, 2017.
+
+\bibitem[Martin(2026)]{martin2026explainable}
+R~John Martin.
+\newblock Explainable credit risk modeling with hybrid tabular deep learning
+  and adaptive feature routing.
+\newblock 2026.
+\newblock \doi{10.15240/tul/001/2026-5-005}.
+
+\bibitem[Melchor-Pérez et~al.(2025)Melchor-Pérez, Martínez-Trinidad,
+  Carrasco-Ochoa, and Santiago-Alvarado]{melchor2025oversampling}
+Erwis Melchor-Pérez, José~Fco. Martínez-Trinidad, J.~Ariel Carrasco-Ochoa,
+  and Agustin Santiago-Alvarado.
+\newblock Oversampling and instance selection to predict credit risk.
+\newblock \emph{International Journal of Applied Pattern Recognition}, 2025.
+\newblock \doi{10.1504/IJAPR.2025.10073009}.
+\newblock in press.
+
+\bibitem[Mukherjee and Khushi(2021)]{mukherjee2021smote}
+Mimi Mukherjee and Matloob Khushi.
+\newblock Smote-enc: A novel smote-based method to generate synthetic data for
+  nominal and continuous features.
+\newblock \emph{Applied system innovation}, 4\penalty0 (1):\penalty0 18, 2021.
+\newblock \doi{10.3390/asi4010018}.
+
+\bibitem[Nguyen and Ngo(2025)]{nguyen2025comparative}
+Nhat Nguyen and Duy Ngo.
+\newblock Comparative analysis of boosting algorithms for predicting personal
+  default.
+\newblock \emph{Cogent Economics \& Finance}, 13\penalty0 (1):\penalty0
+  2465971, 2025.
+\newblock \doi{10.1080/23322039.2025.2465971}.
+
+\bibitem[Oliveira and Basso(2025)]{oliveira2025advancing}
+Naz{\'a}rio Augusto~de Oliveira and Leonardo Fernando~Cruz Basso.
+\newblock Advancing credit rating prediction: The role of machine learning in
+  corporate credit rating assessment.
+\newblock \emph{Risks}, 2025.
+\newblock \doi{10.3390/risks13060116}.
+
+\bibitem[Rambauli et~al.(2026)Rambauli, Ravele, and
+  Sigauke]{rambauli2026application}
+Mulavhelesi Rambauli, Thakhani Ravele, and Caston Sigauke.
+\newblock Application of explainable ai and uncertainty quantification in
+  credit risk assessment.
+\newblock \emph{Risks}, 14\penalty0 (7):\penalty0 152, 2026.
+
+\bibitem[Ravi et~al.(2025)Ravi, Srivastava, Singh, Burila, Kassetty,
+  Vardhineedi, Pasam, Prova, and De]{ravi2025explainable}
+Vishnu Ravi, Vineet~Kumar Srivastava, Maninder~Pal Singh, Ravi~Kumar Burila,
+  Nikhil Kassetty, Padma~Naresh Vardhineedi, Venkata~Reddy Pasam, Nuzhat
+  Noor~Islam Prova, and Indrajit De.
+\newblock Explainable ai (xai) for credit scoring and loan approvals.
+\newblock \emph{arXiv}, 2025.
+
+\bibitem[Ribeiro et~al.(2016)Ribeiro, Singh, and Guestrin]{ribeiro2016should}
+Marco~Tulio Ribeiro, Sameer Singh, and Carlos Guestrin.
+\newblock " why should i trust you?" explaining the predictions of any
+  classifier.
+\newblock In \emph{Proceedings of the 22nd ACM SIGKDD international conference
+  on knowledge discovery and data mining}, pages 1135--1144, 2016.
+\newblock \doi{10.1145/2939672.2939778}.
+
+\bibitem[Sowmiya et~al.(2024)Sowmiya, Jaya~Sri, Deepshika, and
+  Hanushya~Devi]{sowmiya2024credit}
+MN~Sowmiya, S~Jaya~Sri, S~Deepshika, and G~Hanushya~Devi.
+\newblock Credit risk analysis using explainable artificial intelligence.
+\newblock \emph{Journal of Soft Computing Paradigm}, 6\penalty0 (3):\penalty0
+  272--283, 2024.
+\newblock \doi{10.36548/jscp.2024.3.004}.
+
+\bibitem[Sun et~al.(2025)Sun, Liu, and Zhang]{sun2025enhancing}
+Xinyu Sun, Jiayu Liu, and Yan Zhang.
+\newblock Enhancing credit risk prediction through an ensemble of explainable
+  model.
+\newblock \emph{Journal of Systems Science and Systems Engineering}, pages
+  1--22, 2025.
+\newblock \doi{10.1007/s11518-025-5663-y}.
+
+\bibitem[Sundaravadivel et~al.(2025)Sundaravadivel, Isaac, Elangovan,
+  KrishnaRaj, Rahul, and Raja]{sundaravadivel2025optimizing}
+P~Sundaravadivel, R~Augustian Isaac, D~Elangovan, D~KrishnaRaj, VV~Rahul, and
+  R~Raja.
+\newblock Optimizing credit card fraud detection with random forests and smote.
+\newblock \emph{Scientific Reports}, 15\penalty0 (1):\penalty0 1--12, 2025.
+\newblock \doi{10.1038/s41598-025-00873-y}.
+
+\bibitem[Thomas et~al.(2017)Thomas, Crook, and Edelman]{thomas2017credit}
+Lyn Thomas, Jonathan Crook, and David Edelman.
+\newblock \emph{Credit scoring and its applications}.
+\newblock SIAM, 2017.
+
+\bibitem[Wang et~al.(2024)Wang, Liang, Hancock, and
+  Khoshgoftaar]{wang2024feature}
+Huanjing Wang, Qianxin Liang, John~T Hancock, and Taghi~M Khoshgoftaar.
+\newblock Feature selection strategies: a comparative analysis of shap-value
+  and importance-based methods.
+\newblock \emph{Journal of Big Data}, 11\penalty0 (1):\penalty0 44, 2024.
+\newblock \doi{10.1186/s40537‑024‑00905‑w}.
+
+\bibitem[Wang et~al.(2025)Wang, Yu, Ma, Chen, and Wu]{wang2025two}
+Lu~Wang, Zecheng Yu, Jingling Ma, Xiaofang Chen, and Chong Wu.
+\newblock A two-stage interpretable model to explain classifier in credit risk
+  prediction.
+\newblock \emph{Journal of Forecasting}, 2025.
+\newblock \doi{10.1002/for.3288}.
+
+\bibitem[Weber et~al.(2024)Weber, Carl, and Hinz]{weber2024applications}
+Patrick Weber, K~Valerie Carl, and Oliver Hinz.
+\newblock Applications of explainable artificial intelligence in finance—a
+  systematic review of finance, information systems, and computer science
+  literature.
+\newblock \emph{Management Review Quarterly}, 74\penalty0 (2):\penalty0
+  867--907, 2024.
+\newblock \doi{10.1007/s11301-023-00320-0}.
+
+\bibitem[Wu(2024)]{wu2024credit}
+Chenxi Wu.
+\newblock Credit risk unveiled: Decision trees triumph in comparative machine
+  learning study.
+\newblock \emph{Applied and Computational Engineering}, 79:\penalty0 174--181,
+  2024.
+\newblock \doi{10.54254/2755-2721/79/20241613}.
+
+\bibitem[Xia et~al.(2025)Xia, Wang, Lan, Liu, and Wu]{xia2025confidence}
+Meng Xia, Zhijie Wang, Xingyu Lan, Wanan Liu, and Jiawei Wu.
+\newblock Confidence-driven under-sampling decision forest for imbalanced
+  credit scoring.
+\newblock \emph{Engineering Applications of Artificial Intelligence},
+  147:\penalty0 110278, 2025.
+\newblock \doi{10.1016/j.engappai.2025.110278}.
+
+\bibitem[Yao et~al.(2025)Yao, Hu, Song, and Zhang]{yao2025novel}
+Gang Yao, Xiaojian Hu, Pingfan Song, and Yue Zhang.
+\newblock A novel class-imbalance-oriented feature selection method based on
+  bpnns and adaboost for enterprise credit risk prediction in the supply chain
+  context.
+\newblock \emph{International Journal of Information Technology \& Decision
+  Making}, 2025.
+\newblock \doi{10.1142/S0219622025500403}.
+
+\bibitem[Yeo et~al.(2025)Yeo, Van Der~Heever, Mao, Cambria, Satapathy, and
+  Mengaldo]{yeo2025comprehensive}
+Wei~Jie Yeo, Wihan Van Der~Heever, Rui Mao, Erik Cambria, Ranjan Satapathy, and
+  Gianmarco Mengaldo.
+\newblock A comprehensive review on financial explainable ai.
+\newblock \emph{Artificial Intelligence Review}, 58\penalty0 (6):\penalty0
+  1--49, 2025.
+\newblock \doi{10.1007/s10462-024-11077-7}.
+
+\bibitem[Yu et~al.(2025)Yu, Huang, Tang, and Zheng]{yu2025hybrid}
+Tao Yu, Wei Huang, Xin Tang, and Duosi Zheng.
+\newblock A hybrid unsupervised machine learning model with spectral clustering
+  and semi-supervised support vector machine for credit risk assessment.
+\newblock \emph{PloS one}, 20\penalty0 (1):\penalty0 e0316557, 2025.
+\newblock \doi{10.1371/journal.pone.0316557}.
+
+\bibitem[Zandi et~al.(2025)Zandi, Korangi, {\'O}skarsd{\'o}ttir, Mues, and
+  Bravo]{zandi2025attention}
+Sahab Zandi, Kamesh Korangi, Mar{\'\i}a {\'O}skarsd{\'o}ttir, Christophe Mues,
+  and Cristi{\'a}n Bravo.
+\newblock Attention-based dynamic multilayer graph neural networks for loan
+  default prediction.
+\newblock \emph{European Journal of Operational Research}, 321\penalty0
+  (2):\penalty0 586--599, 2025.
+\newblock \doi{10.1016/j.ejor.2024.09.025}.
+
+\bibitem[Zeng and Lau(2025)]{zeng2025nexus}
+Li~Zeng and Wee-Yeap Lau.
+\newblock Nexus between esg performance and credit risk in chinese fintech
+  companies.
+\newblock \emph{Asia-Pacific Financial Markets}, pages 1--29, 2025.
+\newblock \doi{10.1007/s10690-025-09528-4}.
+
+\bibitem[Zhang et~al.(2025{\natexlab{a}})Zhang, Zhang, Liu, and
+  Wang]{zhang2025blockchain}
+Xinjian Zhang, Yuting Zhang, Xuefeng Liu, and Ruping Wang.
+\newblock Blockchain-based intelligent risk management decision support system
+  for supply chain financing.
+\newblock \emph{International Journal of Intelligent Information Technologies
+  (IJIIT)}, 21\penalty0 (1):\penalty0 1--24, 2025{\natexlab{a}}.
+\newblock \doi{10.4018/IJIIT.369153}.
+
+\bibitem[Zhang et~al.(2025{\natexlab{b}})Zhang, Chen, and
+  Tian]{zhang2025method}
+Yan Zhang, Lin Chen, and Yixiang Tian.
+\newblock A method for evaluating the interpretability of machine learning
+  models in predicting bond default risk based on lime and shap.
+\newblock \emph{arXiv preprint arXiv:2502.19615}, 2025{\natexlab{b}}.
+\newblock \doi{10.48550/arXiv.2502.19615}.
+
+\bibitem[Zhao et~al.(2024)Zhao, Liu, and Zhao]{zhao2024improved}
+Xiaosong Zhao, Yong Liu, and Qiangfu Zhao.
+\newblock Improved lightgbm for extremely imbalanced data and application to
+  credit card fraud detection.
+\newblock \emph{IEEE Access}, 2024.
+\newblock \doi{10.1109/ACCESS.2024.3487212}.
+
+\bibitem[Zhou and Wang(2025)]{zhou2025enhancing}
+Guanglan Zhou and Shiru Wang.
+\newblock Enhancing credit risk decision-making in supply chain finance with
+  interpretable machine learning model.
+\newblock \emph{IEEE Access}, 13:\penalty0 14239--14251, 2025.
+\newblock \doi{10.1109/ACCESS.2025.3530433}.
+
+\bibitem[Zhu et~al.(2025)Zhu, Wu, Yu, and Zhang]{zhu2025hybrid}
+Jianxin Zhu, Xiong Wu, Lean Yu, and Xiaoming Zhang.
+\newblock A hybrid clustering and boosting tree feature selection (cbtfs)
+  method for credit risk assessment with high-dimensionality.
+\newblock \emph{Technological and Economic Development of Economy}, pages
+  1--33, 2025.
+\newblock \doi{10.3846/tede.2025.23060}.
+
+\bibitem[Zou et~al.(2025{\natexlab{a}})Zou, Cai, Chu, Zhao, Cai, Shen, and
+  Ren]{zou2025variable}
+Shujie Zou, Zhiming Cai, Chiawei Chu, Zefeng Zhao, Haohao Cai, Ning Shen, and
+  Jie Ren.
+\newblock Variable selection and fusion sampling of unbalanced data in credit
+  risk assessment.
+\newblock \emph{Computational Economics}, pages 1--31, 2025{\natexlab{a}}.
+\newblock \doi{10.1007/s10614-025-10943-y}.
+
+\bibitem[Zou and Cheng(2025)]{zou2025level}
+Yao Zou and Guanghua Cheng.
+\newblock Level-wise feature-guided cascading ensembles for credit scoring.
+\newblock \emph{Symmetry}, 17\penalty0 (6):\penalty0 914, 2025.
+\newblock \doi{10.3390/sym17060914}.
+
+\bibitem[Zou et~al.(2025{\natexlab{b}})Zou, Xia, and Lan]{zou2025interpretable}
+Yao Zou, Meng Xia, and Xingyu Lan.
+\newblock Interpretable credit scoring based on an additive extreme gradient
+  boosting.
+\newblock \emph{Chaos, Solitons \& Fractals}, 194:\penalty0 116216,
+  2025{\natexlab{b}}.
+\newblock \doi{10.1016/j.chaos.2025.116216}.
+
+\end{thebibliography}

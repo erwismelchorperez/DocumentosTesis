@@ -1,0 +1,266 @@
+{\color{blue}
+\section{Experimental Results}\label{sec:experimental}
+The objective of this evaluation is to assess the prediction quality of PbCRPE for credit risk prediction, with particular emphasis on Type~I Error and Type~II Error, since these two metrics provide a direct assessment of the two types of prediction errors that can occur in credit risk prediction. Type~I Error corresponds to non-defaulters incorrectly predicted as defaulters, whereas Type~II Error corresponds to actual defaulters incorrectly predicted as non-defaulters. Both types of errors are relevant in credit risk prediction because they represent economic consequences for lending institutions.\newline
+Other evaluation metrics considered in the experiments, including Accuracy, F-measure, and AUC, are also reported as supplementary material in the project repository \footnote{\url{https://github.com/}} to facilitate comprehensive inspection and reproducibility of the experimental results.\newline
+PbCRPE is compared with thirteen recent state-of-the-art algorithms for credit risk prediction across eleven public and private credit risk datasets. We replicated these algorithms from studies published between 2025 and 2026 because they represent recent developments in machine-learning-based and explainable techniques for credit risk prediction, and we evaluated them on benchmark datasets also included in our study. This selection provides a comparison between PbCRPE and recent state-of-the-art works reported in the literature.
+\subsection{Datasets}
+The experimental evaluation was done on eleven credit risk datasets obtained from both public and private sources. We selected the public datasets based on their use in recent state-of-the-art studies on credit risk prediction, allowing PbCRPE and the state-of-the-art algorithms to be evaluated on common benchmark were obtained form public sources, including the UCI Machine Learning Repository\footnote{\url{https://archive.ics.uci.edu/}}, Kaggle\footnote{\url{https://www.kaggle.com/}}, Figshare\footnote{\url{https://figshare.com/articles/dataset/DefaultData_and_PPDaiData/13573871?utm_source=chatgpt.com}}, and Hugging Face\footnote{\url{https://huggingface.co/datasets/vitaliykinakh/heloc?utm_source=chatgpt.com}}. These datasets have been previously used in credit risk prediction studies and provide a common basis for evaluating and comparing credit risk prediction algorithms. Overall, the datasets exhibit substantial variation in both size and class distribution, ranging from 628 to 150{,}000 instances and from relatively low class imbalance ($IR = 1.09$) to substantially higher class imbalance ($IR = 13.96$). Additionally, we included a dataset provided by a private financial institution in México. Due to a contractual confidentiality agreement, the identity of the financial institution that could reveal or further characterize this dataset cannot be disclosed.\newline
+Table~\ref{conjuntodedatos} summarizes the main characteristics of the datasets used in the experiments, including the number of instances, the total number of features, and their distribution into numerical and categorical features, class distribution, imbalance ratio (IR), and origin. The first dataset is the one provided by a private financial institution in Mexico.%, and the credit scoring datasets compiled by \cite{thomas2017credit}. 
+\newline
+\begin{table}[H]
+	\centering
+	\caption{Characteristics of the eleven credit risk datasets used in the experimental evaluation.}
+	\label{conjuntodedatos}
+	\begin{threeparttable}
+		\resizebox{13cm}{!}{%
+			\begin{tabular}{lccccccc}
+				\hline
+				\multicolumn{1}{c}{\textbf{Dataset}} &
+				\textbf{Instances} & \textbf{Features} &
+				\textbf{Numerical/Categorical} &
+				\textbf{No-defaulter} & \textbf{Defaulter} &
+				\textbf{IR} & \textbf{Origin} \\ \hline
+				EIZ            &   5,510   & 22 & 13/9  &   2,295  &  3,215  &  1.40  & Private $^{f}$ \\
+				AER            &   1,319   & 12 & 9/3   &   1,023  &    296  &  3.45  & Kaggle $^{c}$  \\
+				Australia      &     690   & 14 & 6/8   &     307  &    383  &  1.24  & UCI $^{b}$ \\
+				Japan          &     690   & 15 & 6/9   &     307  &    383  &  1.24  & UCI $^{b}$ \\
+				German         &   1,000   & 20 & 7/13  &     700  &    300  &  2.33  & UCI $^{b}$ \\
+				HMEQ-Data      &   3,364   & 12 & 10/2  &   3,064  &    300  & 10.21  & Kaggle $^{c}$  \\
+				Taiwan         &  30,000   & 24 & 20/3  &  23,364  &  6,636  &  3.52  & Kaggle $^{c}$  \\
+				GMSC           & 150,000   & 11 & 10/1  & 139,974  & 10,026  & 13.96  & Kaggle $^{c}$  \\
+				Heloc          &  10,459   & 23 & 23/0  &   5,000  &  5,459  &  1.09  & Hugging Face $^{e}$  \\
+				Loan data set  &     628   & 12 & 7/4   &     332  &    296  &  1.12  & Kaggle $^{c}$  \\
+				PPDai          &  55,596   & 29 & 22/7  &  48,413  &  7,183  &  6.74  & Figshare $^{d}$ \\
+				%Thomas dataset &   1,225   & 14 & 14/0  &     902  &    323  &  2.79  & \cite{thomas2017credit}  \\
+				\hline
+		\end{tabular}}
+		
+		\begin{tablenotes}
+			\footnotesize
+			\item[b] Dataset obtained from the UCI Machine Learning Repository.
+			\item[c] Dataset obtained from Kaggle.
+			\item[d] Dataset obtained from Figshare.
+			\item[e] Dataset obtained from Hugging Face.  
+			\item[f] EIZ is a private dataset provided by a financial institution in Mexico.
+			%\item[] Dataset obtained from the book \textit{Credit Scoring and Its Applications} by \cite{thomas2017credit}
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+\subsection{Quality evaluation of credit risk prediction}
+To evaluate PbCRPE's prediction quality, each dataset is divided into two stratified subsets 80\% for training and the remaining 20\% set, preserving the original class distribution. For PbCRPE, we applied SMOTENC exclusively to the training set to address class imbalance, following the recommendation in \cite{melchor2025oversampling}. We then used the resulting balanced training set to train PbCRPE, while the testing set remained unchanged and was used exclusively for the final evaluation.\newline
+For the state-of-the-art algorithms, we used the corresponding implementation when the authors made the source code available through a public repository. For the remaining algorithms, we developed implementations based on the details provided in their respective publications. All replicated algorithms were evaluated using the same eleven credit risk datasets considered for the evaluation of PbCRPE. Therefore, this study$^{'}$s results were obtained under the same experimental conditions.\newline
+Figure~\ref{fig:errortipoi} presents the mean Type~I Error obtained by PbCRPE and the compared state-of-the-art algorithms across the eleven evaluated datasets. Lower values indicate a lower proportion of defaulters incorrectly classified as non-defaulters.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{img/errortipoI}
+	\caption{Mean Type~I Error obtained by PbCRPE and the compared state-of-the-art approaches across the eleven evaluated credit risk datasets. }
+	\label{fig:errortipoi}
+\end{figure}
+Across the eleven evaluated datasets, PbCRPE achieves a mean Type~I Error of \textbf{0.148}, the lowest mean value among the evaluated approaches. This result indicates that PbCRPE incorrectly classifies a smaller proportion of non-defaulters as defaulters than the compared algorithms. Therefore, PbCRPE achieves the lowest mean Type~I Error among the evaluated approaches.\newline
+Figure~\ref{fig:errortipoii} presents the mean Type~II Error obtained by PbCRPE and the compared state-of-the-art algorithms across the eleven evaluated datasets.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{img/errortipoII}
+	\caption{Mean Type~II Error obtained by PbCRPE and the compared state-of-the-art across the eleven evaluated credit risk datasets.}
+	\label{fig:errortipoii}
+\end{figure}
+Across the eleven evaluated datasets, PbCRPE achieves a mean Type~II Error of \textbf{0.142}, which is the lowest mean value among the evaluated approaches. This result indicates that PbCRPE incorrectly predicts a smaller proportion of actual defaulters as non-defaulters than the compared algorithms. \newline
+The Type~I and Type~II Error provide complementary information about the behavior of the evaluated predictors. Type~I Error reflects the proportion of non-defaulters incorrectly predicted as defaulters, whereas Type~II Error reflects the proportion of defaulters incorrectly predicted as non-defaulters. Therefore, analyzing both error types allows us to determine whether a predictor reduces one type of error while increasing the other.\newline
+As it can be seen in Figures \ref{fig:errortipoi} and \ref{fig:errortipoii}, PbCRPE obtains the lowest mean values for both Type~I Error and Type~II Error across the eleven evaluated datasets. This result indicates that the predictor simultaneously reduces the proportion of non-defaulters incorrectly predicted as defaulters and the proportion of defaulters incorrectly predicted as non-defaulters. In particular, the lower Type~II Error indicates that PbCRPE incorrectly classifies fewer actual defaulters as non-defaulters, which because identifying defaulters is a primary concern in this study.\newline
+When both error types are analyzed jointly, the works closest to “Our Proposal” on one error type are considerably farther on the other (Figure Z). On Type I Error, \cite{sun2025enhancing} (0.158), \cite{baisholan2025fraudx} (0.162), \cite{nguyen2025comparative} (0.164), and \cite{wang2025two}, \cite{rambauli2026application} and \cite{zhou2025enhancing} (0.169 each) approach the value of “Our Proposal” (0.148); however, their Type II Error is high (between 0.322 and 0.334), roughly twice their own Type I Error and more than twice the Type II Error of “Our Proposal” (0.142). Symmetrically, on Type II Error, \cite{gramifar2026credit} (0.179) and \cite{martin2026explainable} (0.172) come close to “Our Proposal”, but at the cost of a high Type I Error (0.337 and 0.419, respectively), i.e., 1.9 to 2.4 times their own Type II Error. On the other hand, \cite{keskin2026gradient} keeps both errors close to each other (0.249 and 0.244), but at a considerably higher level than “Our Proposal” in both cases. Overall, “Our Proposal” is the only work that simultaneously achieves low and balanced errors (0.148 and 0.142).
+%Figures~\ref{fig:wintieloss_typeI} and~\ref{fig:wintieloss_typeII} show the Win/Tie/Loss counts of each evaluated approach against the other 13 state-of-the-art across the 11 dataset. For Type~I Error (Figure~\ref{fig:wintieloss_typeI}), PbCRPE achieves the highest win rate, with \textbf{69.9\%}, followed by \cite{baisholan2025fraudx} and \cite{sun2025enhancing}, with \textbf{67.1\%} each. Although PbCRPE leads on this metric, the difference with respect to its two closest competitors is moderate. For Type~II Error (Figure~\ref{fig:wintieloss_typeII}), PbCRPE ties for the highest win rate with \cite{gramifar2026credit}, with \textbf{75.5\%} each, followed by \cite{martin2026explainable} with \textbf{67.1\%}. Notably, \cite{gramifar2026credit} and \cite{martin2026explainable}, which obtain high win rates for Type~II Error, rank among the lowest approaches for Type~I Error, with win rates of \textbf{30.8\%} and \textbf{32.9\%}, respectively. This result is consistent with the Type~I/Type~II discussed previously (Figure~\ref{fig:errortipoi_ii}). In contrast, PbCRPE remains among the two approaches with the highest win rates for both error types, indicating a more balanced behavior across Type~I and Type~II Error when compared with the evaluated state-of-the-art approaches.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{img/wtl_en_ErrorTipoI}
+	\caption{Win/Tie/Loss count of each work on Type I Error against the other 13 works evaluated across the 11 datasets.}
+	\label{fig:wintieloss_typeI}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{img/wtl_en_ErrorTipoII}
+	\caption{Win/Tie/Loss count of each work on Type II Error against the other 13 works evaluated across the 11 datasets.}
+	\label{fig:wintieloss_typeII}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.6\linewidth]{img/tradeoff_errorI_II}
+	\caption{Mean Type I and Type~II Error obtained by PbCRPE and the compared state-of-the-art across the eleven evaluated credit risk datasets. }
+	\label{fig:errortipoi_ii}
+\end{figure}
+Figure~\ref{fig:errortipoi_ii} compares the mean Type~I and Type~II Error obtained by the 13 evaluated works and Our Proposal. Our Proposal achieves the lowest mean value for both error types, with values of \textbf{0.148} and \textbf{0.142}, respectively. The close values of Type~I and Type~II Error indicate that the two types of classification errors occur at similar rates for Our Proposal. In contrast, the works closest to Our Proposal in terms of Type~I Error, namely \cite{sun2025enhancing}, \cite{baisholan2025fraudx}, and \cite{nguyen2025comparative}, obtain values ranging from 0.158 to 0.164, but their Type~II Error values are approximately twice as high, ranging from 0.32 to 0.33. Conversely, the works that obtain relatively low Type~II Error values, namely \cite{gramifar2026credit} and \cite{martin2026explainable}, with values ranging from 0.17 to 0.18, exhibit Type~I Error 2 times higher than those of Our Proposal. These results reveal a clear between the two types of error for several of the evaluated works, where a lower value for one error type is accompanied by a substantially higher value for the other. Our Proposal is the only evaluated work that simultaneously achieves the lowest mean Type~I and Type~II Error, indicating a more balanced distribution of classification errors across the two classes.
+\subsection{Discussion}
+PbCRPE achieves prediction compared with the thirteen selected state-of-the-art works while simultaneously providing an explanation for each prediction. Prediction and explanation within a single algorithm an important distinction from post-hoc explanation techniques such as SHAP and LIME, particularly in terms of how explanations are represented. While these techniques generally represent explanations through feature contributions or feature importance, PbCRPE represents explanation through explicit combinations of $feature\#value$ conditions (contrast patterns). This distinction is particularly relevant in credit risk prediction, where default risk may be associated with interactions among financial and personal features rather than with individual features considered independently~\cite{aruleba2025improved}.\newline
+A key of PbCRPE is its representation of explanations through contrast patterns. While other works uses SHAP that assigns a contribution value to each feature according to its contribution to a particular prediction, and LIME that estimates local feature importance using an interpretable model, PbCRPE expresses the explanation as an conjunction of $feature\#value$ conditions that jointly covers the instance. Consequently, the explanation identifies not only the features involved in the prediction, but also the specific values or conditions that occur jointly in the instance and form part of a pattern associated with the predicted class.\newline
+To illustrate the explanation process and enable a direct comparison with SHAP and LIME, we consider an instance from the German Credit dataset presented in Table~\ref{tab:example_instance} PbCRPE, which are then as a \textit{defaulter}. The Table \ref{tab:example_instance} presents the instance's feature values used to compare the different explanation representations.
+\begin{longtable}{
+		>{\raggedright\arraybackslash}p{0.25\textwidth}
+		>{\centering\arraybackslash}p{0.08\textwidth}
+		>{\centering\arraybackslash}p{0.12\textwidth}
+		>{\raggedright\arraybackslash}p{0.48\textwidth}
+	}
+	\caption{Example instance from the German credit dataset.}
+	\label{tab:example_instance}\\
+	\toprule
+	\textbf{Feature} & \textbf{Type} & \textbf{Value} & \textbf{Description} \\
+	\midrule
+	\endfirsthead
+	
+	\multicolumn{4}{c}%
+	{{\tablename\ \thetable{} -- continued from previous page}} \\
+	\toprule
+	\textbf{Feature} & \textbf{Type} & \textbf{Value} & \textbf{Description} \\
+	\midrule
+	\endhead
+	
+	\midrule
+	\multicolumn{4}{r}{{Continued on next page}} \\
+	\endfoot
+	
+	\bottomrule
+	\endlastfoot
+	
+	Status of existing checking account 
+	& C 
+	& A14 
+	& No checking account \\
+	
+	Duration in month
+	& N 
+	& 36 
+	& Duration of the credit: 36 months \\
+	
+	Credit history
+	& C 
+	& A30 
+	& No credits taken/all credits paid back duly \\
+	
+	Purpose
+	& C 
+	& A43 
+	& Radio/television \\
+	
+	Credit amount
+	& N 
+	& 3342 
+	& Credit amount: \$3,342 \\
+	
+	Savings account/bonds 
+	& C 
+	& A65 
+	& Unknown/no savings account \\
+	
+	Present employment since
+	& C 
+	& A75 
+	& Present employment for 7 years or more \\
+	
+	Installment rate in percentage of disposable income
+	& N 
+	& 4 
+	& Installment rate: 4\% of disposable income \\
+	
+	Personal status and sex
+	& C 
+	& A93 
+	& Male, single \\
+	
+	Other debtors/guarantors
+	& C 
+	& A101 
+	& No other debtors or guarantors \\
+	
+	Present residence since
+	& N 
+	& 2 
+	& Present residence since 2 years \\
+	
+	Property
+	& C 
+	& A123 
+	& Car or other property, excluding real estate and savings agreements/life insurance \\
+	
+	Age in years
+	& N 
+	& 51 
+	& Age: 51 years \\
+	
+	Other installment plans
+	& C 
+	& A143 
+	& No other installment plans \\
+	
+	Housing 
+	& C 
+	& A152 
+	& Own housing \\
+	
+	Number of existing credits at this bank
+	& N 
+	& 1 
+	& One existing credit at this bank \\
+	
+	Job
+	& C 
+	& A173 
+	& Skilled employee/official \\
+	
+	Number of people being liable to provide maintenance for
+	& N 
+	& 1 
+	& One person liable to receive maintenance \\
+	
+	Telephone 
+	& C 
+	& A192 
+	& Telephone registered under the customer's name \\
+	
+	Foreign worker
+	& C 
+	& A201 
+	& Foreign worker: yes \\
+	
+\end{longtable}
+Due to space limitations, the original feature names were shortened to concise labels while preserving their original meaning. For example, Credit history, Credit amount, Duration in month, Installment rate in percentage of disposable income, and Number of existing credits at this bank are represented as credit\_history, amount, duration, installment\_rate, and num\_loans, respectively.\newline
+For this instance, PbCRPE first predicts it as a defaulter, then PbCRPE identifies the clusters associated with the predicted class using the contrast pattern-based similarity score defined in Equation~\ref{eq:cluster_similarity}. Among the contrast patterns belonging to the selected cluster that cover the instance, the pattern with the highest support is selected according to the criterion defined in Equation~\ref{eq:pattern_selection}. The pattern selected for this instance is:
+\[
+\begin{aligned}
+	&\mathit{credit\_history} \neq
+	\text{critical account/other credits existing (not at this bank)}
+	\\
+	&\quad \wedge\ \mathit{amount} < \$7{,}824
+	\wedge\ \mathit{duration} > 28\,\mathrm{months}
+	\\
+	&\quad \wedge\ \mathit{installment\_rate} > 2\%
+	\wedge\ \mathit{num\_loans} \leq 1.
+\end{aligned}
+\]
+Thus, the contrast pattern covers the instance because all of its $feature\#value$ conditions are simultaneously. For example, the condition $\mathit{credit\_history} \neq \text{critical account/other credits existing (not at this bank)}$ is because the instance has value \text{$\texttt{A30}$}, corresponding to \textit{No credits taken/all credits paid back duly}.
+Similarly, $\mathit{amount} < \$7{,}824$ is satisfied because the credit amount is \$3,342; and so on with the other $feature\#value$ conditions. Since a contrast pattern is defined as a conjunction of conditions, the pattern covers the instance only when all conditions are simultaneously.\newline
+The same instance was used to generate explanations using through SHAP and LIME. Figure~\ref{fig:explanation_comparison} presents the explanations generated by both techniques for the instance shown in Table~\ref{tab:example_instance}. 
+\begin{figure}[H]
+	\centering
+	
+	\begin{subfigure}[b]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{img/shap.png}
+		\caption{SHAP.}
+		\label{fig:explanation_shap}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{img/lime_nodefaulter.png}
+		\caption{LIME.}
+		\label{fig:explanation_lime}
+	\end{subfigure}
+	\caption{Explanations generated by SHAP and LIME for the same instance from the German Credit dataset classified as \textit{defaulter} by PbCRPE.}
+	\label{fig:explanation_comparison}
+\end{figure}
+As shown in Figure~\ref{fig:explanation_comparison}, SHAP and LIME represent the explanation through the contribution or importance of individual features. These representations make it possible to identify the features that influence on the prediction. Thus, a feature may contribute positively or negatively to the predicted class, providing information about the local influence of different features on the decision.\newline
+In contrast, PbCRPE represents the explanation through combination of conditions that must be jointly. In the considered instance, the conditions $\mathit{credit\_history} \neq \texttt{A34}$, $\mathit{amount} < \$7{,}824$, $\mathit{duration} > 28\,\mathrm{months}$, $\mathit{installment\_rate} > 2\%$, and $\mathit{num\_loans} \leq 1$ form a contrast pattern that covers the instance and is associated with the predicted class. Therefore, PbCRPE identifies not only which features participate in the explanation, but also which specific values or conditions must occur jointly. Consequently, the PbCRPE explanation can be directly interpreted as a joint configuration of conditions associated with the predicted class rather than as a set of independent importance scores.\newline
+From a credit risk perspective, this distinction may be particularly relevant. In the analyzed instance, PbCRPE not only considers features such as $\mathit{duration}$, $\mathit{amount}$, and $\mathit{installment\_rate}$, but also shows that their specific values occur jointly with a particular credit history condition and a specific number of existing loans. This provides a structured description of the context associated with the classification as a \textit{defaulter}.\newline
+Another relevant characteristic of PbCRPE is that the pattern used to explain an instance is not obtained solely from the individual instance. The pattern is selected from contrast patterns associated with a cluster of similar instances corresponding to the predicted class. Consequently, the explanation is a group of similar instances that share the conditions represented by the pattern. This provides additional context, as the pattern can be interpreted not only as a description of the individual instance but also as a configuration occurring among a similar cases in the predicted class.\newline
+The example also illustrates the role of performing contrast pattern mining at the cluster level rather than directly at the class level. Instead of extracting patterns intended to characterize all instances belonging to a given class, PbCRPE mines contrast patterns from groups of similar instances within each class. This strategy local structures within the same class, enabling the resulting patterns to represent $feature\#value$ conditions more specific to particular groups of similar instances. Therefore, the explanation is associated not only with the predicted class but also with a specific group of similar instances represented by the selected cluster.\newline
+%The experimental results further confirm that the coverage condition required by the explanation procedure was satisfied for all evaluated instances. Across the twelve datasets, every evaluated instance was covered by at least one contrast pattern mined from a cluster associated with its predicted class. Consequently, the similarity score could be computed from covering contrast patterns for all evaluated instances, allowing the explanation procedure to be applied without requiring a fallback mechanism. These findings provide empirical evidence that the coverage condition defined by the explanation procedure was consistently satisfied under the experimental conditions considered in this study.\newline
+Taken together, the results indicate that PbCRPE combines good quality prediction with an explanation representation based on contrast patterns that joint $feature\#value$ conditions shared by similar instances. While SHAP and LIME primarily summarize the local influence of features, PbCRPE expresses a joint configuration of conditions associated with the predicted instance and supported by a group of similar instances in the predicted class. This representation, similar to those used by decision trees in the prediction stage, provides a structured, interpretable explanation particularly useful in credit risk, where understanding the conditions leading to a particular is important as the prediction itself.	This is possible because the proposed algorithm bases both credit risk prediction and its explanation on the same decision-tree approach.
+}

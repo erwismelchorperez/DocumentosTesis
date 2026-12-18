@@ -1,0 +1,49 @@
+This is BibTeX, Version 0.99d (TeX Live 2025/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: articulo.aux
+The style file: plainnat.bst
+Database file #1: bibliografia/bibliografia.bib
+Warning--empty journal in huang1997clustering
+Warning--empty journal in martin2026explainable
+You've used 70 entries,
+            2773 wiz_defined-function locations,
+            1018 strings with 20654 characters,
+and the built_in function-call counts, 35380 in all, are:
+= -- 3191
+> -- 2289
+< -- 39
++ -- 771
+- -- 696
+* -- 3057
+:= -- 5545
+add.period$ -- 274
+call.type$ -- 70
+change.case$ -- 440
+chr.to.int$ -- 65
+cite$ -- 142
+duplicate$ -- 1520
+empty$ -- 2619
+format.name$ -- 808
+if$ -- 7355
+int.to.chr$ -- 6
+int.to.str$ -- 1
+missing$ -- 71
+newline$ -- 421
+num.names$ -- 280
+pop$ -- 757
+preamble$ -- 1
+purify$ -- 371
+quote$ -- 0
+skip$ -- 1210
+stack$ -- 0
+substring$ -- 1103
+swap$ -- 165
+text.length$ -- 14
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 765
+warning$ -- 2
+while$ -- 306
+width$ -- 0
+write$ -- 1026
+(There were 2 warnings)

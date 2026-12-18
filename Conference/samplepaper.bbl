@@ -1,0 +1,74 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{aruleba2025effective}
+Aruleba, I., Sun, Y.: An improved ensemble method with data resampling for
+  credit risk prediction. IEEE Access  (2025).
+  \doi{10.1109/ACCESS.2025.3563432}
+
+\bibitem{baisholan2025fraudx}
+Baisholan, N., Dietz, J.E., Gnatyuk, S., Turdalyuly, M., Matson, E.T.,
+  Baisholanova, K.: Fraudx ai: An interpretable machine learning framework for
+  credit card fraud detection on imbalanced datasets. Computers
+  \textbf{14}(4), ~120 (2025). \doi{10.3390/computers14040120}
+
+\bibitem{damanik2025advanced}
+Damanik, N., Liu, C.M.: Advanced fraud detection: Leveraging k-smoteenn and
+  stacking ensemble to tackle data imbalance and extract insights. IEEE Access
+  (2025). \doi{10.1109/ACCESS.2024}
+
+\bibitem{gramifar2026credit}
+Gramifar, M., Kabir, G., Khan, S.A.: Credit risk assessment using bayesian
+  networks and machine learning approaches. Advanced Engineering Informatics
+  \textbf{74},  104638 (2026). \doi{10.1016/j.aei.2026.104638}
+
+\bibitem{hartomo2025novel}
+Hartomo, K.D., Arthur, C., Nataliani, Y.: A novel weighted loss tabtransformer
+  integrating explainable ai for imbalanced credit risk datasets. IEEE Access
+  (2025). \doi{10.1109/ACCESS.2025.3541878}
+
+\bibitem{keskin2026gradient}
+Keskin, Z., {\"O}zk{\i}r, V.: Gradient boosting framework with weight of
+  evidence encoding for vehicle credit default prediction under extreme class
+  imbalance. Mathematics  \textbf{14}(11), ~1935 (2026)
+
+\bibitem{martin2026explainable}
+Martin, R.J.: Explainable credit risk modeling with hybrid tabular deep
+  learning and adaptive feature routing. E\&M Economics and Management  (2026).
+  \doi{10.15240/tul/001/2026-5-005}
+
+\bibitem{nguyen2025comparative}
+Nguyen, N., Ngo, D.: Comparative analysis of boosting algorithms for predicting
+  personal default. Cogent Economics \& Finance  \textbf{13}(1),  2465971
+  (2025). \doi{10.1080/23322039.2025.2465971}
+
+\bibitem{rambauli2026application}
+Rambauli, M., Ravele, T., Sigauke, C.: Application of explainable ai and
+  uncertainty quantification in credit risk assessment. Risks  \textbf{14}(7),
+  ~152 (2026)
+
+\bibitem{sun2025enhancing}
+Sun, X., Liu, J., Zhang, Y.: Enhancing credit risk prediction through an
+  ensemble of explainable model. Journal of Systems Science and Systems
+  Engineering  \textbf{34}(5),  619--640 (2025).
+  \doi{10.1007/s11518-025-5663-y}
+
+\bibitem{wang2025two}
+Wang, L., Yu, Z., Ma, J., Chen, X., Wu, C.: A two-stage interpretable model to
+  explain classifier in credit risk prediction. Journal of Forecasting  (2025).
+  \doi{10.1002/for.3288}
+
+\bibitem{zandi2025attention}
+Zandi, S., Korangi, K., {\'O}skarsd{\'o}ttir, M., Mues, C., Bravo, C.:
+  Attention-based dynamic multilayer graph neural networks for loan default
+  prediction. European Journal of Operational Research  \textbf{321}(2),
+  586--599 (2025). \doi{10.1016/j.ejor.2024.09.025}
+
+\bibitem{zhou2025enhancing}
+Zhou, G., Wang, S.: Enhancing credit risk decision-making in supply chain
+  finance with interpretable machine learning model. IEEE Access  \textbf{13},
+  14239--14251 (2025). \doi{10.1109/ACCESS.2025.3530433}
+
+\end{thebibliography}

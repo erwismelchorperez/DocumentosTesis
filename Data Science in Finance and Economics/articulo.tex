@@ -1,0 +1,89 @@
+\documentclass{dsfe}
+
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{threeparttable}
+\usepackage{float}
+\usepackage{longtable}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{txfonts}
+\def\typeofarticle{Research article}
+\def\currentvolume{1}
+\def\currentissue{x}
+\def\currentyear{2024}
+\def\currentmonth{Received date 1 July 2016, Accepted date 6 September}
+\def\ppages{xxx--xxx}
+\def\DOI{10.3934/DSFE.2022xxx}
+\def\Received{July 2022}
+\def\Revised{August 2022}
+\def\Accepted{September 2022}
+\def\Published{December 2022}
+\usepackage{lineno}
+
+\newcommand{\ep}{\varepsilon}
+\newcommand{\eps}[1]{{#1}_{\varepsilon}}
+
+
+%\numberwithin{equation}{section}
+%\DeclareMathOperator*{\essinf}{ess\,inf}
+
+
+\begin{document}
+\linenumbers
+
+\title{An explainable algorithm for credit risk prediction based on contrast patterns}
+
+\author{%
+  Erwis Melchor Pérez\affil{1}\corrauth,
+  José Francisco Martínez Trinidad\affil{1}\corrauth 
+  and
+  Jesús Ariel Carrasco Ochoa\affil{1}\corrauth
+}
+
+% \shortauthors is used in copyright information in the end of the paper
+\shortauthors{the Author(s)}
+
+\address{%
+  \addr{\affilnum{1}}{Ciencias Computacionales, Instituto Nacional de Astrofísica Óptica y Electrónica, Luis Enrique Erro $\#$1, Sta María Tonanzintla, Cholula, 72840, Puebla, Mexico}
+  }
+
+% corresponding author
+\corraddr{\{emelchor, ariel, fmartine\}@inaoep.mx; Tel: +11111111111; Fax: +11111111111.}
+
+\begin{abstract}
+{\color{blue}
+	%Credit risk prediction is essential for the financial sector to assess whether an applicant is likely to default on a financial obligation. Machine learning algorithms, particularly decision tree-based predictors, have demonstrated strong predictive capabilities for credit risk prediction. However, in financial applications, predictive results must also be supported by explanations that make the factors underlying each decision understandable. The lack of such explanations can hinder transparency, regulatory compliance, and user trust. Experimental results on several datasets show that PbCRPE achieves the lowest Type I Error and Type II Error among the compared approaches, while providing explanations. Moreover, unlike feature-level importance techniques such as SHAP and LIME, PbCRPE explains predictions through conjunctions of $feature\#value$ conditions, which provide financial institutions with richer justifications for credit decisions, supporting regulatory compliance and enhancing communication with applicants. Overall, PbCRPE advances explainable credit risk prediction by combining prediction with explanations based on contrast patterns.
+	Credit risk prediction plays an important role in financial decision-making, where incorrect predictions can have significant consequences for both lending institutions and applicants. Aditionally, predictive approaches should not only provide accurate credit risk predictions but also provide explanations that allow users to understand the factors underlying individual decisions. This paper proposes PbCRPE, a pattern-based algorithm for explainable credit risk prediction that combines a credit risk predictor with contrast patterns to provide instance-level explanations. PbCRPE first obtains the predicted class of an instance and then identifies similar training instances within the predicted class to generate an explanation. Contrast patterns are extracted from similar instances and represented as conjunctions of $feature\#value$ conditions, allowing PbCRPE to explain predictions through combinations of feature values rather than individual feature importance scores. The proposed approach is evaluated on eleven credit risk datasets, including public and private data, and compared with state-of-the-art approaches using Type~I Error, Type~II Error, and other commonly used quality measure. Experimental results show that PbCRPE achieves the lowest mean Type~I Error and Type~II Error among the evaluated approaches, combined with instance-level explanations based on contrast patterns.
+}
+\end{abstract}
+
+\keywords{credit risk, pattern recognition, clustering}
+
+\maketitle
+
+	\input{introduction}
+	\input{relatedworks}
+	\input{explainablealgorithm}
+	\input{results_discusion}
+	\input{conclusion}
+
+\section*{Use of AI tools declaration}
+The authors declare they have not used Artificial Intelligence (AI) tools in the creation of this article.
+
+\section*{Acknowledgments (All sources of funding of the study must be disclosed)}
+This research was partially supported by the Secretaría de Ciencia, Humanidades, Tecnología e Innovación of México (SECIHTI) through its graduate study scholarship program. Special thanks also to financial institution operating in the state of Oaxaca, Mexico for providing the data that made this research possible.
+
+\section*{Conflict of interest}
+The authors declare no conflicts of interest.
+
+\bibliographystyle{plainnat}
+\bibliography{bibliografia/bibliografia.bib}
+
+\section*{Supplementary (if necessary)}
+
+We encourage authors to submit detailed supplementary, including dataset, document, image, video, software code, protocol, supporting information, table etc, but some large datasets ( $>$ 100 MB) should be deposited in specialized service providers by author. The supplementary should be submitted in a separated file.
+
+\end{document}
